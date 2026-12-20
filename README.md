@@ -36,6 +36,7 @@ Chips Alliance is an organization that brings together industry leaders and univ
 |[NEORV32](https://github.com/stnolting/neorv32)|VHDL|rv32[i/e][a][c][m][u]x[Zbb]... |2 stage|FPGA | BSD3 | ![](https://img.shields.io/github/stars/stnolting/neorv32?label=★)
 |[vroom](https://github.com/MoonbaseOtago/vroom)|Verilog|rv64imafdchb[v]|OOO, 7+ stage, SMT-2|ASIC|GPL3| ![](https://img.shields.io/github/stars/MoonbaseOtago/vroom?label=★)
 |[FWRISC-S](https://github.com/Featherweight-IP/fwrisc)|SystemVerilog|rv32i[mc]||FPGA|Apache2| ![](https://img.shields.io/github/stars/Featherweight-IP/fwrisc?label=★)
+|[aRVern](https://github.com/Arvern-Silicon/arvern)|Verilog|rv32{i,e}[m][b][c]|4 stage|FPGA,ASIC|BSD3| ![](https://img.shields.io/github/stars/Arvern-Silicon/arvern?label=★)
 
 ## Verification
 - [riscv-formal](https://github.com/YosysHQ/riscv-formal)  
